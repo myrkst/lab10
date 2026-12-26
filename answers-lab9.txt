@@ -1,6 +1,0 @@
-git init
-drwx------  7 cs266015 stud26  4096 Dec  7 12:33 .git
-git status
-kanena den parakolouthite
-den parakolouthountai .gitignore, answers-lab9.txt/ ,lab9 ,tikz-example.tex
-git add .
